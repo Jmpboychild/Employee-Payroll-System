@@ -1,0 +1,4 @@
+# Standard library covers tkinter, sqlite3, hashlib, csv, datetime, unittest, shutil
+# Optional libraries for formatted PDF payslips and styled Excel exports (cleanly falls back to .txt / .csv if omitted)
+reportlab>=4.0.0
+openpyxl>=3.1.0
